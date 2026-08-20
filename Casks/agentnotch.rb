@@ -7,7 +7,7 @@ cask "agentnotch" do
   desc "macOS menu bar app for AI coding assistant telemetry"
   homepage "https://github.com/AppGram/agentnotch"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "AgentNotch.app"
 
